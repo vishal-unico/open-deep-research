@@ -42,6 +42,7 @@ const firecrawlTools: AllowedTools[] = ['search', 'extract', 'scrape'];
 const allTools: AllowedTools[] = [...firecrawlTools, 'deepResearch'];
 
 const app = new FirecrawlApp({
+  apiUrl: 'http://34.107.93.96:3002',
   apiKey: process.env.FIRECRAWL_API_KEY || '',
 });
 
